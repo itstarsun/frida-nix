@@ -4,116 +4,116 @@
     "hash": "sha256-EVRYcORDms8KluF4966zkc16iDAYNN4WiPEJlhlSysg=",
     "url": "https://files.pythonhosted.org/packages/95/05/f5457f674d31c4ce9555b8920f369d30c0a94f951fe0eec5c247e286b8b8/frida_tools-14.13.2.tar.gz"
   },
-  "_version": "17.27.4",
+  "_version": "17.28.1",
   "artifacts": {
     "frida-core-devkit": {
       "aarch64-darwin": {
-        "hash": "sha256-Q9tiCCNBLXrxolyIae57u4nnt/z4+vYzVyhynbWsjpE=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-core-devkit-17.27.4-macos-arm64.tar.xz"
+        "hash": "sha256-oR+Wmafa3aFfP+xcolZdxKwLwpiJ2kTSr3kLyY4872c=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-core-devkit-17.28.1-macos-arm64.tar.xz"
       },
       "aarch64-linux": {
-        "hash": "sha256-ROQ6Ee+YpvixGuIN9JVsnnXb2r5WpipuzlFeCx29x7o=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-core-devkit-17.27.4-linux-arm64.tar.xz"
+        "hash": "sha256-JsNl0bvF4rIrgK6TJe37hOT4xMhdWHzWo+YDBaE70mQ=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-core-devkit-17.28.1-linux-arm64.tar.xz"
       },
       "x86_64-darwin": {
-        "hash": "sha256-m9w5EZSFyNlo0bmunn/qdvTsCdpnCTb3MDwkzN5WTJ4=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-core-devkit-17.27.4-macos-x86_64.tar.xz"
+        "hash": "sha256-XVTgbxJp5y/ir3YKIGGcPIzZSNXF2KLpQFrPFAyznrY=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-core-devkit-17.28.1-macos-x86_64.tar.xz"
       },
       "x86_64-linux": {
-        "hash": "sha256-xi0mtVB36KsdszkZa8uVUDbzVGqLHqRXcA1rM02vjPw=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-core-devkit-17.27.4-linux-x86_64.tar.xz"
+        "hash": "sha256-510voK4GLjLp4REbAhGMFd7Lg9WmR4HTF9XDmK98sjs=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-core-devkit-17.28.1-linux-x86_64.tar.xz"
       }
     },
     "frida-gum-devkit": {
       "aarch64-darwin": {
-        "hash": "sha256-X8eGlHFIE7eOAtCIQReIDdpo7XE4GUFcPLcRuApbhr0=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-gum-devkit-17.27.4-macos-arm64.tar.xz"
+        "hash": "sha256-F8F/qHq5ExmoaTzNhzsg23yOHV3aAXVnFQv1yQITiN0=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-gum-devkit-17.28.1-macos-arm64.tar.xz"
       },
       "aarch64-linux": {
-        "hash": "sha256-p+SVs1rjotS4hABlYeRnrX7kMb7P/Mc7i7uqnlnFK00=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-gum-devkit-17.27.4-linux-arm64.tar.xz"
+        "hash": "sha256-cdIcpCpyvKKlAwvvlkDdgzjKVDxvmsO1zGYWSEw5Ycc=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-gum-devkit-17.28.1-linux-arm64.tar.xz"
       },
       "x86_64-darwin": {
-        "hash": "sha256-LLRbKJoTNjepb2gEBzocVOsHY09YxFHF6+KT5+vDpFY=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-gum-devkit-17.27.4-macos-x86_64.tar.xz"
+        "hash": "sha256-G60fDZ5zeKSmxGcGyfToGmZaLiYhxq64wha4mFYtxk8=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-gum-devkit-17.28.1-macos-x86_64.tar.xz"
       },
       "x86_64-linux": {
-        "hash": "sha256-sK0N50QXtX9yZ2A0lgPuezXF8l5lnCr+EQvUjX1O7zg=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-gum-devkit-17.27.4-linux-x86_64.tar.xz"
+        "hash": "sha256-GZBqf0opoJCvZFI+XgCKW3LE6ff20cCUaC4b5KpE3Pg=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-gum-devkit-17.28.1-linux-x86_64.tar.xz"
       }
     },
     "frida-gumjs-devkit": {
       "aarch64-darwin": {
-        "hash": "sha256-pPeYt9FkysvGqIDOiyyfDQ596UktPi2Ree0KPxyOyXo=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-gumjs-devkit-17.27.4-macos-arm64.tar.xz"
+        "hash": "sha256-wbuCPmtmkhXvisjuEDINEuO83oMG7oQWm7/IIDwiUXM=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-gumjs-devkit-17.28.1-macos-arm64.tar.xz"
       },
       "aarch64-linux": {
-        "hash": "sha256-HAWn7xxDKAthEbjmcelsnR/xjti0Hm7VVQWM36oov50=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-gumjs-devkit-17.27.4-linux-arm64.tar.xz"
+        "hash": "sha256-g23i58an2WGFT4effjyNnAznwpl2s4hynanc4+1iKiI=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-gumjs-devkit-17.28.1-linux-arm64.tar.xz"
       },
       "x86_64-darwin": {
-        "hash": "sha256-tg52chfWZ4Kjl11deNHnhp2OqqFVwTYBGZw20/dbdZI=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-gumjs-devkit-17.27.4-macos-x86_64.tar.xz"
+        "hash": "sha256-Nvq3bDgp80aYrWLejdHtLg7e0NHRJV43XV2LFPg9A0Y=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-gumjs-devkit-17.28.1-macos-x86_64.tar.xz"
       },
       "x86_64-linux": {
-        "hash": "sha256-oJez/r12GFSsCXOHFbHBxwOOiJLHNplbzU6Ye1jBwlw=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-gumjs-devkit-17.27.4-linux-x86_64.tar.xz"
+        "hash": "sha256-5vjeLeUlLauFKhcUMHM1lNGyfOdEC8qbb3XYTA/trkI=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-gumjs-devkit-17.28.1-linux-x86_64.tar.xz"
       }
     },
     "frida-portal": {
       "aarch64-darwin": {
-        "hash": "sha256-+PuqWEA59ktmFJb+3bdn5f7MQcKhGOhp+w42SP2sjp4=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-portal-17.27.4-macos-arm64.xz"
+        "hash": "sha256-hk0YVfLNcccdvtdnapnRxqAobFeK6XAY2RxrVx+1xHw=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-portal-17.28.1-macos-arm64.xz"
       },
       "aarch64-linux": {
-        "hash": "sha256-u//9lIMDKRt7yLM6OWXlUug6WMlvAPO0zBloSVFc7Bg=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-portal-17.27.4-linux-arm64.xz"
+        "hash": "sha256-VLydAh6FZFoJJAGS5sPxtO7PbXX4zA/znpHdmXV4DQI=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-portal-17.28.1-linux-arm64.xz"
       },
       "x86_64-darwin": {
-        "hash": "sha256-BfG17YZj8ciU6sassRlqt6Mkn4baSZ6rIHPYBy+nzvo=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-portal-17.27.4-macos-x86_64.xz"
+        "hash": "sha256-X97LNO2aw5Cz1X2h5Tn5G+wya4LaMrr/NeF4LfQHTyY=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-portal-17.28.1-macos-x86_64.xz"
       },
       "x86_64-linux": {
-        "hash": "sha256-b2YpB0nvKKH+akFmRcxDiDEhFZDhtG2P0DDSIWATx6s=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-portal-17.27.4-linux-x86_64.xz"
+        "hash": "sha256-u1Fn/MjFsxvQGVWaVxrfelbICI7KQNLL0w5cS0b0GxA=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-portal-17.28.1-linux-x86_64.xz"
       }
     },
     "frida-server": {
       "aarch64-darwin": {
-        "hash": "sha256-5Db8McvKEcOmjInK583TxXkLiFO/dD3ykzLF9JhemZU=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-server-17.27.4-macos-arm64.xz"
+        "hash": "sha256-kcf4+9A6oLPPnbb72UhG4X2M804uFg9Q4garzVRLJ38=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-server-17.28.1-macos-arm64.xz"
       },
       "aarch64-linux": {
-        "hash": "sha256-TeMWMuO2msFt9GsLO8H9kIWdYkjkEORhjWu4tzbxLPc=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-server-17.27.4-linux-arm64.xz"
+        "hash": "sha256-JF0s9uAFEdy1dLt5vdo5/ojDjcIYvplupd0cHXlqCmk=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-server-17.28.1-linux-arm64.xz"
       },
       "x86_64-darwin": {
-        "hash": "sha256-mjFSakZyHgTQKy+xeALs/aNGmE8L1Dlg+78tB1sAeMk=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-server-17.27.4-macos-x86_64.xz"
+        "hash": "sha256-Q7D6dpJ1V3VMAZJTrKKkMUj89E3J2Nya57h8b6ShXW0=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-server-17.28.1-macos-x86_64.xz"
       },
       "x86_64-linux": {
-        "hash": "sha256-QSHKmdaMBW4vClbMGEN1kCy3ufdsKtohaOLCYVvKoKw=",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-server-17.27.4-linux-x86_64.xz"
+        "hash": "sha256-fkpX+uoGKMdFk4ExzJhqpzUlvMbd7KSskYeHzA+F6Bk=",
+        "url": "https://github.com/frida/frida/releases/download/17.28.1/frida-server-17.28.1-linux-x86_64.xz"
       }
     }
   },
   "wheels": {
     "frida": {
       "aarch64-darwin": {
-        "hash": "sha256-MTOzTy2Oj90rOpUkVZx6vVztR7LG0aujRfT3lU2UoyA=",
-        "url": "https://files.pythonhosted.org/packages/0b/7b/9f360ea4caa355c159735d25b206e0cad06b0fd436d7fbf1f793e2b2380c/frida-17.27.4-cp37-abi3-macosx_11_0_arm64.whl"
+        "hash": "sha256-Aj9MJOxVBrHRcP6bTo8ZcH8QuTQ8aE6f4llsB4X4hmY=",
+        "url": "https://files.pythonhosted.org/packages/43/b1/95ce5129c31d0d695ccf9587550e30e5af7b590442197d1c0e91c9c77a55/frida-17.28.1-cp37-abi3-macosx_11_0_arm64.whl"
       },
       "aarch64-linux": {
-        "hash": "sha256-2IGadmporD9voMD5K417TgM1xfcZa1HRdl2LJc2g3u4=",
-        "url": "https://files.pythonhosted.org/packages/10/59/5111b3f7b5c56eeb6ff5d77f2546897b5a9681e652b36c5ced64d3b723d5/frida-17.27.4-cp37-abi3-manylinux2014_aarch64.whl"
+        "hash": "sha256-+0S57zz/e/967+lXokY3XmOGsIA/9YWofTM2nj+KBCM=",
+        "url": "https://files.pythonhosted.org/packages/bc/a0/c30ea77aafb74c1e1c8c87154d5f234dd4f235c154c5238be01acb8e481e/frida-17.28.1-cp37-abi3-manylinux2014_aarch64.whl"
       },
       "x86_64-darwin": {
-        "hash": "sha256-IKcucqccee+CxI6lN/A57/ChmOP2gJBhRvqj7L4F0vs=",
-        "url": "https://files.pythonhosted.org/packages/96/e3/ecb893f3c8ce1ac445a0c8d971babda7c2abd9ea887d880cbfe26212bca2/frida-17.27.4-cp37-abi3-macosx_10_13_x86_64.whl"
+        "hash": "sha256-wt/2tbhYCmZFbHH3N5wiTq4DYnHAbDidoa9j1DbSE20=",
+        "url": "https://files.pythonhosted.org/packages/9b/31/daa03eaef596647f8915102009ad7fcde5d22dc51f30b5370567e82c11e9/frida-17.28.1-cp37-abi3-macosx_10_13_x86_64.whl"
       },
       "x86_64-linux": {
-        "hash": "sha256-AQ1N1fgUV9A6NsbueaKsavQF7JmxH4CCgMTr9Lu5mAo=",
-        "url": "https://files.pythonhosted.org/packages/08/20/6641bce21e44eb6b10a51a4d6f58cba2dc48ec2cbc6822f22c3d3fe065a3/frida-17.27.4-cp37-abi3-manylinux1_x86_64.whl"
+        "hash": "sha256-exAJobaaTat0pH8R9Iya0Y8HXzxtsZwlAwp5/hD//UA=",
+        "url": "https://files.pythonhosted.org/packages/62/e5/402257053b9410bfc67f2b6cf754916a7e54899a2d945ecb0ff63eae1c65/frida-17.28.1-cp37-abi3-manylinux1_x86_64.whl"
       }
     }
   }
